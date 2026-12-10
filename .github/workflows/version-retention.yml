@@ -1,0 +1,20 @@
+name: Retain five official FireBridge releases
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: firebridge-release-retention
+  cancel-in-progress: false
+jobs:
+  retain:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Read current retention policy
+        run: git clone --depth 1 https://github.com/Methe85/FireBridge-Releases.git policy
+      - name: Retain five official releases
+        run: python3 policy/tools/release_retention.py --apply
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
