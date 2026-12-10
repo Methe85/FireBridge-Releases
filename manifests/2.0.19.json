@@ -1,0 +1,15 @@
+{
+  "version": "2.0.19",
+  "name": "FireBridge-Setup-2.0.19.exe",
+  "size": 82076715,
+  "sha256": "7451330a4b867ef099a4699a5b7ef27748e323bac120b58e296dc129c7960120",
+  "sources": {
+    "firebridge": "045fc460a8a12f6bd4ef4c23fb615e759a4e75c0",
+    "whatsapp": "c99a8dad84dac99e3719f4b3158d7d2fa16ef342"
+  },
+  "tests": {
+    "app_tests": 1561,
+    "bot_tests": 113,
+    "bundled_bot_tests": 113
+  }
+}
