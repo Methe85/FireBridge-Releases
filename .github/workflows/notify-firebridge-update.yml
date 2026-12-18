@@ -4,17 +4,16 @@ on:
     types: [published]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
-      - name: Notify version-only update service
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Record and notify verified official release version
         env:
-          FIREBRIDGE_TAG: ${{ github.event.release.tag_name }}
-        run: |
-          version="${FIREBRIDGE_TAG#v}"
-          if [ -n "$version" ]; then
-            [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
-          fi
-          curl --fail --retry 4 --retry-delay 15 --max-time 25 -X POST "https://firebridge-info.funkraum.workers.dev/api/updates/refresh-release?expected=$version"
+          GH_TOKEN: ${{ github.token }}
+        run: python .github/scripts/notify-release.py
