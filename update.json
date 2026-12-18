@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "builds",
-  "version": "2.0.43",
+  "version": "2.0.44",
   "installer": {
-    "name": "FireBridge-Setup-2.0.43.exe",
-    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/29ea0c73e305e265193e25f7bb8661ab609a78fe/installer/FireBridge-Setup-2.0.43.exe",
-    "size": 83013462,
-    "sha256": "7fa97f7e37f66f98707be3fa8c0bce0d9e27d65b92ec181f2caf49267fa0ffea"
+    "name": "FireBridge-Setup-2.0.44.exe",
+    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/57f2f2a83010677a3b665e1cf2a2f5f0b6e44dd8/installer/FireBridge-Setup-2.0.44.exe",
+    "size": 83114643,
+    "sha256": "1c86a51c00cda54cbea7b22ff50c18914105c386f452498b5fcd597f4f89d20c"
   }
 }
