@@ -10,4 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Notify version-only update service
-        run: curl --fail --retry 4 --retry-delay 15 --max-time 25 -X POST https://firebridge-info.funkraum.workers.dev/api/updates/refresh-release
+        env:
+          FIREBRIDGE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version="${FIREBRIDGE_TAG#v}"
+          if [ -n "$version" ]; then
+            [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          fi
+          curl --fail --retry 4 --retry-delay 15 --max-time 25 -X POST "https://firebridge-info.funkraum.workers.dev/api/updates/refresh-release?expected=$version"
