@@ -1,0 +1,13 @@
+name: Notify FireBridge of published release
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify version-only update service
+        run: curl --fail --retry 4 --retry-delay 15 --max-time 25 -X POST https://firebridge-info.funkraum.workers.dev/api/updates/refresh-release
