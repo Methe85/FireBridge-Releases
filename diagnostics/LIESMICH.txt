@@ -1,0 +1,6 @@
+FireBridge Update-Diagnose
+
+ZIP entpacken und FireBridge-Update-Diagnose.cmd im normalen Betriebskonto doppelklicken.
+Die Aufgabenwerte werden an die bestehende C:\ProgramData\FireBridge\logs\firebridge.log angehaengt. Anschliessend diese Logdatei im Chat senden. Keine weitere Logdatei wird erstellt. Falls der Zugriff scheitert, bitte die sichtbare Fehlermeldung melden.
+
+Die Diagnose liest nur die zwei festen FireBridge-Aufgaben und Installationsangaben. Keine Aufgabenanlage/-ausfuehrung/-loeschung, keine Rechte- oder Konfigurationsaenderung. Keine automatische Uebertragung. Das bestehende Log enthaelt moeglicherweise weitere Betriebsdaten; nicht oeffentlich veroeffentlichen.
