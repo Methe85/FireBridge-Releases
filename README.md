@@ -4,7 +4,7 @@ Dieser Branch stellt geprüfte Zwischenstände bereit. Offizielle Releases werde
 
 Aktueller Build: **v2.0.45**. Ab v2.0.9 liest FireBridge update.json; ältere Versionen benötigen einmalig die manuelle Installation.
 
-Jede Installation erfordert weiterhin die Bestätigung am PC. SHA-256 und Größe werden vor Installation geprüft. Diese Prüfung ist kein unabhängiger Herausgebernachweis.
+Manuelle Updates werden am PC bestätigt. Bei ausdrücklich aktivierten automatischen Updates und eingerichteter erhöhter Startaufgabe installiert FireBridge geprüfte Updates selbstständig. SHA-256 und Größe werden vor Installation geprüft; dies ist kein unabhängiger Herausgebernachweis.
 
 ## Downloads
 
