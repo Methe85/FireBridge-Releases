@@ -1,101 +1,41 @@
 {
   "schema_version": 1,
   "channel": "builds",
-  "version": "2.0.60",
+  "version": "2.0.61",
   "installer": {
-    "name": "FireBridge-Setup-2.0.60.exe",
-    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/1632752ea257f335289c82c6579dde4a0488b777/installer/FireBridge-Setup-2.0.60.exe",
-    "size": 85515976,
-    "sha256": "7b78966914b15f67c3645ed4cfb4498ef12e90fb4d4d71ac3082703c464a5cde"
+    "name": "FireBridge-Setup-2.0.61.exe",
+    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/713b01708dba164ca6cf3b620d411056de043c8f/installer/FireBridge-Setup-2.0.61.exe",
+    "size": 84388552,
+    "sha256": "4a73931b4610ce27c0d25e6ea9e4d18ea5531a5d94d339948e3892c3ebd79531"
   },
   "review": {
-    "version": "2.0.60",
+    "version": "2.0.61",
     "policy": "publish_with_disclosed_pending_reviews",
     "antivirus_status": "follow_up_required",
     "antivirus_files": [
       {
-        "name": "FireBridge-Setup-2.0.60.exe",
-        "sha256": "7b78966914b15f67c3645ed4cfb4498ef12e90fb4d4d71ac3082703c464a5cde",
-        "bytes": 85515976,
-        "status": "completed",
-        "report_url": "https://www.virustotal.com/gui/file/7b78966914b15f67c3645ed4cfb4498ef12e90fb4d4d71ac3082703c464a5cde",
-        "stats": {
-          "malicious": 0,
-          "suspicious": 0,
-          "undetected": 65,
-          "harmless": 0,
-          "timeout": 1,
-          "failure": 1,
-          "type-unsupported": 6
-        },
-        "detections": {},
-        "timeout_engines": [
-          "Rising"
-        ],
-        "failure_engines": [
-          "DeepInstinct"
-        ],
-        "analysis_date": null,
-        "observed_utc": "2026-12-21T14:21:07.085303+00:00",
-        "analysis_time_note": "UI displayed relative analysis age; exact API epoch not retrieved"
+        "name": "FireBridge-Setup-2.0.61.exe",
+        "sha256": "4a73931b4610ce27c0d25e6ea9e4d18ea5531a5d94d339948e3892c3ebd79531",
+        "bytes": 84388552,
+        "status": "not_verified",
+        "report_url": "https://www.virustotal.com/gui/file/4a73931b4610ce27c0d25e6ea9e4d18ea5531a5d94d339948e3892c3ebd79531"
       },
       {
         "name": "FireBridge/FireBridge.exe",
-        "sha256": "7541aeac976fc17c752325ac925c64fef1743320987c64fe4948d8fea03321d8",
-        "bytes": 11205624,
-        "status": "completed",
-        "report_url": "https://www.virustotal.com/gui/file/7541aeac976fc17c752325ac925c64fef1743320987c64fe4948d8fea03321d8",
-        "stats": {
-          "malicious": 1,
-          "suspicious": 0,
-          "undetected": 66,
-          "harmless": 0,
-          "timeout": 1,
-          "failure": 1,
-          "type-unsupported": 4
-        },
-        "detections": {
-          "SecureAge": "Malicious"
-        },
-        "timeout_engines": [
-          "Skyhigh (SWG)"
-        ],
-        "failure_engines": [
-          "Zillya"
-        ],
-        "analysis_date": null,
-        "observed_utc": "2026-12-21T14:21:07.085303+00:00",
-        "analysis_time_note": "UI displayed relative analysis age; exact API epoch not retrieved"
+        "sha256": "05c0fab71430b532a86c8bf34ef01a99d5e310349e5958d40195a16e516d756b",
+        "bytes": 10420432,
+        "status": "not_verified",
+        "report_url": "https://www.virustotal.com/gui/file/05c0fab71430b532a86c8bf34ef01a99d5e310349e5958d40195a16e516d756b"
       },
       {
-        "name": "FireBridge/_internal/assets/update/2.0.60/FireBridgeUpdateStatus.exe",
-        "sha256": "3fd23f97e5f10df3d43ebd1a88b94746c949b78ab20a961cf303c36acd5a43aa",
-        "bytes": 1309408,
-        "status": "completed",
-        "report_url": "https://www.virustotal.com/gui/file/3fd23f97e5f10df3d43ebd1a88b94746c949b78ab20a961cf303c36acd5a43aa",
-        "stats": {
-          "malicious": 4,
-          "suspicious": 0,
-          "undetected": 65,
-          "harmless": 0,
-          "timeout": 0,
-          "failure": 0,
-          "type-unsupported": 4
-        },
-        "detections": {
-          "Google": "Detected",
-          "Malwarebytes": "MachineLearning/Anomalous.95%",
-          "SecureAge": "Malicious",
-          "Varist": "W32/MSIL_Kryptik.CMS.gen!Eldorado"
-        },
-        "timeout_engines": [],
-        "failure_engines": [],
-        "analysis_date": null,
-        "observed_utc": "2026-12-21T14:21:07.085303+00:00",
-        "analysis_time_note": "UI displayed relative analysis age; exact API epoch not retrieved"
+        "name": "FireBridge/_internal/assets/update/2.0.61/FireBridgeUpdateStatus.exe",
+        "sha256": "c91f07155955977e3ca4a0ddf379d81b1c09142c274d138eb5bb1fc444b24391",
+        "bytes": 1160928,
+        "status": "not_verified",
+        "report_url": "https://www.virustotal.com/gui/file/c91f07155955977e3ca4a0ddf379d81b1c09142c274d138eb5bb1fc444b24391"
       }
     ],
-    "license_status": "rust-bridge 0.5.4 unresolved; user expressly requests public distribution with visible disclosure; no third-party rights grant inferred",
+    "license_status": "Rust-Bridge0.5.4 MIT/AGPL provenance unresolved; included original notices are not legal clearance. See RUST_BRIDGE_LIZENZSTATUS.md.",
     "statement": "Functional/integrity checks passed; pending reviews are not antivirus or legal clearance."
   }
 }
