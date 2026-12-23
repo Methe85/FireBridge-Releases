@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
   "channel": "builds",
-  "version": "2.0.65",
+  "version": "2.0.66",
   "installer": {
-    "name": "FireBridge-Setup-2.0.65.exe",
-    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/c982ea10c50ca144315a875afbeccd9b8559234f/installer/FireBridge-Setup-2.0.65.exe",
-    "size": 85414408,
-    "sha256": "e712329899781270bb5ae95da5075db444181d30bfc2acb3caf7c0fe347ff777"
+    "name": "FireBridge-Setup-2.0.66.exe",
+    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/29b569d26b03df817050b607e25ef0f62460d942/installer/FireBridge-Setup-2.0.66.exe",
+    "size": 85419192,
+    "sha256": "08debebfa7e7a6adee8057c095e09fb43e1dfeb3615fad0081d00a359cbf6ae6"
   },
   "review": {
-    "version": "2.0.65",
+    "version": "2.0.66",
     "policy": "publish_with_disclosed_pending_reviews",
     "antivirus_status": "follow_up_required",
     "antivirus_files": [
       {
-        "name": "FireBridge-Setup-2.0.65.exe",
-        "sha256": "e712329899781270bb5ae95da5075db444181d30bfc2acb3caf7c0fe347ff777",
-        "bytes": 85414408,
+        "name": "FireBridge-Setup-2.0.66.exe",
+        "sha256": "08debebfa7e7a6adee8057c095e09fb43e1dfeb3615fad0081d00a359cbf6ae6",
+        "bytes": 85419192,
         "status": "not_verified",
-        "report_url": "https://www.virustotal.com/gui/file/e712329899781270bb5ae95da5075db444181d30bfc2acb3caf7c0fe347ff777"
+        "report_url": "https://www.virustotal.com/gui/file/08debebfa7e7a6adee8057c095e09fb43e1dfeb3615fad0081d00a359cbf6ae6"
       },
       {
         "name": "FireBridge/FireBridge.exe",
-        "sha256": "a2e8733b2ddaaa826d9a2f9ef75be06cf5c2e70dfd5e9dbaa7a668bd7f4edfa5",
-        "bytes": 11226672,
+        "sha256": "cfb698c0212e26da0f9d08fd9367e982a5921327822d7bab83d7a4b1d201c8c8",
+        "bytes": 11228024,
         "status": "not_verified",
-        "report_url": "https://www.virustotal.com/gui/file/a2e8733b2ddaaa826d9a2f9ef75be06cf5c2e70dfd5e9dbaa7a668bd7f4edfa5"
+        "report_url": "https://www.virustotal.com/gui/file/cfb698c0212e26da0f9d08fd9367e982a5921327822d7bab83d7a4b1d201c8c8"
       },
       {
-        "name": "FireBridge/_internal/assets/update/2.0.65/FireBridgeUpdateStatus.exe",
-        "sha256": "741ed5d50fa8e3b7994483494e763c765b0dec24903ab4346b2fae14610cf7b2",
-        "bytes": 1161440,
+        "name": "FireBridge/_internal/assets/update/2.0.66/FireBridgeUpdateStatus.exe",
+        "sha256": "4cdba096c3cb42d59d6461d2a7fd5f79ea4a1c1bd08b63dfbf7fb8884ff73a07",
+        "bytes": 1162976,
         "status": "not_verified",
-        "report_url": "https://www.virustotal.com/gui/file/741ed5d50fa8e3b7994483494e763c765b0dec24903ab4346b2fae14610cf7b2"
+        "report_url": "https://www.virustotal.com/gui/file/4cdba096c3cb42d59d6461d2a7fd5f79ea4a1c1bd08b63dfbf7fb8884ff73a07"
       }
     ],
     "license_status": "Rust-Bridge license provenance unresolved; original notices included; no legal clearance claimed.",
