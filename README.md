@@ -2,7 +2,7 @@
 
 Dieser Branch stellt geprüfte Zwischenstände bereit. Offizielle Releases werden separat manuell veröffentlicht.
 
-Aktueller Build: **v2.0.87**. Ab v2.0.9 liest FireBridge update.json; ältere Versionen benötigen einmalig die manuelle Installation.
+Aktueller Build: **v2.0.88**. Ab v2.0.9 liest FireBridge update.json; ältere Versionen benötigen einmalig die manuelle Installation.
 
 Manuelle Updates werden am PC bestätigt. Bei ausdrücklich aktivierten automatischen Updates und eingerichteter erhöhter Startaufgabe installiert FireBridge geprüfte Updates selbstständig. SHA-256 und Größe werden vor Installation geprüft; dies ist kein unabhängiger Herausgebernachweis.
 
@@ -15,17 +15,17 @@ Antivirusstatus: **follow_up_required**.
 
 Original notices retained; historical Rust-Bridge provenance unresolved; no legal clearance claimed.
 
-Dateibezogene Befunde, Scannerfehler und Berichte: [Prüfnachweis](manifests/2.0.87.json).
+Dateibezogene Befunde, Scannerfehler und Berichte: [Prüfnachweis](manifests/2.0.88.json).
 
 ## Downloads
 
-- [v2.0.87](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.87.exe) – SHA256 `2367a91c999c604f2fa586f49ca05a647593747879fa42f967e6beee7b19a959`
-- [v2.0.86](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.86.exe) – SHA256 `13686dc3b9ce1e0ef605e19df75cfdcaf7dc7a80c54db209af053693064c04f6`
-- [v2.0.85](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.85.exe) – SHA256 `4462162cfb3c5568829480c04ffaa214a351d7198dcae9298ded91b29ffd1ca7`
-- [v2.0.84](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.84.exe) – SHA256 `e3007240beedb84f9ad5e23b675326e82d4726196bf5f980c5b21114359a5a31`
-- [v2.0.83](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.83.exe) – SHA256 `e56d08ef98ea1ccf6b267b4f0c7f4a5902e054a87dda6effb8acde28950d98bc`
-- [v2.0.82](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.82.exe) – SHA256 `4794ba7041b631f5657da268c5caa3efbf9fd27d1504fedb1cf9bbb7b7f5af3b`
-- [v2.0.81](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.81.exe) – SHA256 `81c2b9a3e39feff259f05e5a46a43350044fc6f3e4dff4c34ac69ef0c4b6ddc1`
-- [v2.0.80](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.80.exe) – SHA256 `c1a6d66df66e7182932442b937fb53a4ab7bb3a0fe1347a6672cf22d75d9e6fa`
-- [v2.0.79](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.79.exe) – SHA256 `040d8ae3410669a1215e078441d72aeb64f18c11bc08a2bbc4eac9093a5b18c0`
-- [v2.0.78](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/704f66ca2222bacd29131cc4ed6d2c5abc9c05b3/installer/FireBridge-Setup-2.0.78.exe) – SHA256 `feb9f880e7cc3d2cb106ebc14ff8781400e58f567db3a61ee9eca79603052d0d`
+- [v2.0.88](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.88.exe) – SHA256 `ebac0ac1b16baff38f73603020596051050c96f0b7e096f63f01dd1eeb7c351f`
+- [v2.0.87](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.87.exe) – SHA256 `2367a91c999c604f2fa586f49ca05a647593747879fa42f967e6beee7b19a959`
+- [v2.0.86](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.86.exe) – SHA256 `13686dc3b9ce1e0ef605e19df75cfdcaf7dc7a80c54db209af053693064c04f6`
+- [v2.0.85](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.85.exe) – SHA256 `4462162cfb3c5568829480c04ffaa214a351d7198dcae9298ded91b29ffd1ca7`
+- [v2.0.84](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.84.exe) – SHA256 `e3007240beedb84f9ad5e23b675326e82d4726196bf5f980c5b21114359a5a31`
+- [v2.0.83](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.83.exe) – SHA256 `e56d08ef98ea1ccf6b267b4f0c7f4a5902e054a87dda6effb8acde28950d98bc`
+- [v2.0.82](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.82.exe) – SHA256 `4794ba7041b631f5657da268c5caa3efbf9fd27d1504fedb1cf9bbb7b7f5af3b`
+- [v2.0.81](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.81.exe) – SHA256 `81c2b9a3e39feff259f05e5a46a43350044fc6f3e4dff4c34ac69ef0c4b6ddc1`
+- [v2.0.80](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.80.exe) – SHA256 `c1a6d66df66e7182932442b937fb53a4ab7bb3a0fe1347a6672cf22d75d9e6fa`
+- [v2.0.79](https://raw.githubusercontent.com/Methe85/FireBridge-Releases/da27dee13caef8473458dc74e148e73d39da6f0a/installer/FireBridge-Setup-2.0.79.exe) – SHA256 `040d8ae3410669a1215e078441d72aeb64f18c11bc08a2bbc4eac9093a5b18c0`
