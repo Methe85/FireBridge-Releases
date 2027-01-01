@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
   "channel": "builds",
-  "version": "2.0.100",
+  "version": "2.0.101",
   "installer": {
-    "name": "FireBridge-Setup-2.0.100.exe",
-    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/dca566fd7545abda731e819c000ce841e3807ee0/installer/FireBridge-Setup-2.0.100.exe",
-    "size": 73458304,
-    "sha256": "00b3d0d8209295a5a50fd5d5da421a28fb62d5e6b4cff1c9057b11960d6693bc"
+    "name": "FireBridge-Setup-2.0.101.exe",
+    "url": "https://raw.githubusercontent.com/Methe85/FireBridge-Releases/0877e3228318cf8e6de8425df7a51081c6211918/installer/FireBridge-Setup-2.0.101.exe",
+    "size": 73465136,
+    "sha256": "7efd785e8bfda90964cebc221aeb2289335be6792515520cbaa368dbe778b33b"
   },
   "review": {
-    "version": "2.0.100",
+    "version": "2.0.101",
     "policy": "publish_with_disclosed_pending_reviews",
     "antivirus_status": "follow_up_required",
     "antivirus_files": [
       {
-        "name": "FireBridge-Setup-2.0.100.exe",
-        "sha256": "00b3d0d8209295a5a50fd5d5da421a28fb62d5e6b4cff1c9057b11960d6693bc",
-        "bytes": 73458304,
+        "name": "FireBridge-Setup-2.0.101.exe",
+        "sha256": "7efd785e8bfda90964cebc221aeb2289335be6792515520cbaa368dbe778b33b",
+        "bytes": 73465136,
         "status": "not_verified",
-        "report_url": "https://www.virustotal.com/gui/file/00b3d0d8209295a5a50fd5d5da421a28fb62d5e6b4cff1c9057b11960d6693bc"
+        "report_url": "https://www.virustotal.com/gui/file/7efd785e8bfda90964cebc221aeb2289335be6792515520cbaa368dbe778b33b"
       },
       {
         "name": "FireBridge/FireBridge.exe",
-        "sha256": "29d8daf7ab537b8d7a16f2e991985bd8aa4e30e5fc1291b51796b59c49536850",
-        "bytes": 11374000,
+        "sha256": "fede7d79dd7741e988ab3eb15886586161ca928550bc957ef9f81065d35da9c3",
+        "bytes": 11374304,
         "status": "not_verified",
-        "report_url": "https://www.virustotal.com/gui/file/29d8daf7ab537b8d7a16f2e991985bd8aa4e30e5fc1291b51796b59c49536850"
+        "report_url": "https://www.virustotal.com/gui/file/fede7d79dd7741e988ab3eb15886586161ca928550bc957ef9f81065d35da9c3"
       },
       {
-        "name": "FireBridge/_internal/assets/update/2.0.100/FireBridgeUpdateStatus.exe",
+        "name": "FireBridge/_internal/assets/update/2.0.101/FireBridgeUpdateStatus.exe",
         "sha256": "1e34cbc845a66e084b67782029f923106c757f919296ce8421567e1b8d3b5fba",
         "bytes": 1169120,
         "status": "not_verified",
