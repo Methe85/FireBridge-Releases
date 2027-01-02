@@ -1,0 +1,33 @@
+{
+  "filename": "FireBridge-Florian100.exe",
+  "version": "0.1.0",
+  "bytes": 15963184,
+  "sha256": "c9a05550f59451d036bd33c17f9cf62c7bb09c491d16699e198e97e5b795ffdf",
+  "resources": {
+    "_tcl_data/": 839,
+    "_tk_data/": 90
+  },
+  "source_sha256": {
+    "florian.py": "1820e79a6456f26700f274ae693105585e4846a3a0e7bac5e55783f4639f0601",
+    "lage.py": "081afd46e4463caf6e114bf29548b0435aeec0d54dce2ce387941ddb7f272399",
+    "bridge.py": "db9d8a5d3485cb7015e36807a76f4656c0cdde3f1b022ef4a7d6dd1d7f3f5efe",
+    "desktop.py": "c6423ff40a8bc3e481bce1c79354cb5c56a7703b1394942a447a9d6d7ca1f747"
+  },
+  "archive_entries": 1008,
+  "startup": {
+    "window": "FireBridge  ·  Florian 100",
+    "exit_code": 0,
+    "inherited_tcl_tk": false,
+    "path": "C:\\WINDOWS\\System32;C:\\WINDOWS",
+    "isolated_modules": [
+      "_tkinter.pyd",
+      "python314.dll",
+      "tcl90.dll",
+      "tcl9tk90.dll"
+    ]
+  },
+  "independent_antivirus_status": "not_verified",
+  "public_ca_trust": false,
+  "real_alarm_sent": false,
+  "publication_authorization": "Direct user instruction 2027-01-02: veröffentliche gleich alles"
+}
