@@ -1,0 +1,32 @@
+{
+  "filename": "FireBridge-Fahrzeugstatus.exe",
+  "version": "0.1.5",
+  "bytes": 16439256,
+  "sha256": "9b3fa0aa605d705bc1540556ad215dc9904be644cb8f6eebbc4c4e03cd16d2b8",
+  "resources": {
+    "_tcl_data/": 839,
+    "_tk_data/": 90
+  },
+  "source_sha256": {
+    "fahrzeugstatus.pyw": "0392a08dc7c39747fc50e016d04e14f2c1f76f8c9ed3f36a0ee5c3c47487d240",
+    "settings.py": "96f471113054267ce539fd6dec31940359586b3cd621220cd858fc03ba0e8e50",
+    "fireplan.py": "c26a64eddab46922b944f23ff0b6d9c0f5fdd2c73f89f038e65844c89b6c52ec",
+    "statusabgleich.py": "02c39cbc7e309aeaaae155e3d12125b1c292ae4d751024843bafd34e3e9e98c0"
+  },
+  "archive_entries": 1012,
+  "startup": {
+    "window": "FireBridge \u00b7 Fahrzeugstatus",
+    "exit_code": 0,
+    "inherited_tcl_tk": false,
+    "path": "C:\\WINDOWS\\System32;C:\\WINDOWS",
+    "isolated_modules": [
+      "_tkinter.pyd",
+      "python314.dll",
+      "tcl90.dll",
+      "tcl9tk90.dll"
+    ]
+  },
+  "independent_antivirus_status": "not_verified",
+  "public_ca_trust": false,
+  "real_alarm_sent": false
+}

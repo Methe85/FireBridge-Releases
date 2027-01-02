@@ -1,0 +1,38 @@
+{
+  "filename": "FireBridge-Florian100.exe",
+  "version": "0.2.0",
+  "bytes": 16231736,
+  "sha256": "56f818fc6c0b0fbb96347ce7266a8d2a5fbb227cb7442eefbcaea1def9da9e40",
+  "resources": {
+    "_tcl_data/": 839,
+    "_tk_data/": 90
+  },
+  "source_sha256": {
+    "florian.py": "ed957d9ed2ade1c0809e606c7905c5a35b609387210d0b00e3b5265f44f3020f",
+    "lage.py": "855efecdfb7d95e3ab6773dd7811b086970753a5d2d4b9b42ac9415311815800",
+    "bridge.py": "4f65080c8b9d58768a5b1177eef6267b390834cba2f0800c6587c97178b0232a",
+    "desktop.py": "c6423ff40a8bc3e481bce1c79354cb5c56a7703b1394942a447a9d6d7ca1f747",
+    "fenster.py": "123bf59923f98bd3c81072f8ad7b1b48a868b6a3c8011ceda9cbe45bdec2ce50",
+    "karte.py": "bbdd4d186cb387f3754a5fa9ff80e5a8707b4f4dacbd163e1dad3cfa492ed220",
+    "geodaten.py": "b3c1c8a6f98cd4262be9561c28c7f54e0779667c0a5ec74735e5e28d519edf4a",
+    "alarmziele.py": "f1f16f97fc44c5291b22d1557b0c7ff3b857502bc8382f8808910d49f3bb7fc9",
+    "flotte.py": "9d62d428c23252499d9e0d384bbcc5c9c483587addf161571f06fe93df16b5d9",
+    "statusabgleich.py": "02c39cbc7e309aeaaae155e3d12125b1c292ae4d751024843bafd34e3e9e98c0"
+  },
+  "archive_entries": 1009,
+  "startup": {
+    "window": "FireBridge  \u00b7  Florian 100  v0.2.0",
+    "exit_code": 0,
+    "inherited_tcl_tk": false,
+    "path": "C:\\WINDOWS\\System32;C:\\WINDOWS",
+    "isolated_modules": [
+      "_tkinter.pyd",
+      "python314.dll",
+      "tcl90.dll",
+      "tcl9tk90.dll"
+    ]
+  },
+  "independent_antivirus_status": "not_verified",
+  "public_ca_trust": false,
+  "real_alarm_sent": false
+}
